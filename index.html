@@ -53,7 +53,7 @@ const toggle=document.querySelector('#toggle'),links=document.querySelector('#li
     rx += (clamp(-ty * 15, -30, 30) - rx) * a;
     ry += (clamp(tx * 15, -30, 30) - ry) * a;
     scroll += (clamp(window.scrollY * 0.08, 0, 20) - scroll) * a;
-    const float = 12 * Math.sin(elapsed * 2 * Math.PI / 7000);
+    const float = 15 * Math.sin(elapsed * 2 * Math.PI / 7000);
     scene.style.transform = `translate3d(${x}px, ${y + float - scroll}px, 0) rotateX(${rx}deg) rotateY(${ry}deg)`;
     frame = requestAnimationFrame(tick);
   }
